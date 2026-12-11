@@ -1,0 +1,12 @@
+{
+  "participant_id": {
+    "Description": "Coded clinical trial participant identifier"
+  },
+  "age": {
+    "Description": "Participant age (not provided in public metadata for rare clinical cohort privacy)",
+    "Units": "years"
+  },
+  "sex": {
+    "Description": "Participant biological sex (withheld as n/a in public BIDS table; see primary publication)"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "TaskName": "sentences",
+  "SamplingFrequency": 50.0,
+  "PowerLineFrequency": 60.0,
+  "SoftwareFilters": {
+    "SpikeBandPower": {
+      "PassbandHz": 250,
+      "Referencing": "Linear Regression Referencing (LRR)",
+      "BinSizeMs": 20
+    }
+  },
+  "iEEGReference": "n/a",
+  "RecordingDuration": 472.2,
+  "RecordingType": "continuous",
+  "EEGChannelCount": 0,
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 256,
+  "DBSChannelCount": 0,
+  "MiscChannelCount": 0
+}
