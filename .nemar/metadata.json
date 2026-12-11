@@ -1,0 +1,117 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Francis Willett": {
+      "orcid": "0000-0002-2652-8511",
+      "affiliations": [
+        {
+          "name": "Stanford University",
+          "identifier": "https://ror.org/00f54p054",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Erin Kunz": {},
+    "Chaofei Fan": {},
+    "Donald Avansino": {},
+    "Guy Wilson": {},
+    "Eun Young Choi": {
+      "orcid": "0000-0003-3226-1486",
+      "affiliations": [
+        {
+          "name": "Stanford University",
+          "identifier": "https://ror.org/00f54p054",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Foram Kamdar": {},
+    "Matthew Glasser": {},
+    "Leigh Hochberg": {},
+    "Shaul Druckmann": {
+      "orcid": "0000-0003-0068-3377",
+      "affiliations": [
+        {
+          "name": "Stanford University",
+          "identifier": "https://ror.org/00f54p054",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Krishna Shenoy": {},
+    "Jaimie Henderson": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5061/dryad.x69p8czpq",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41586-023-06377-x",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1101/2023.01.21.524489",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001430",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001430",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Data for: A high-performance speech neuroprosthesis",
+  "license": "CC0-1.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "resource_type_specific": "iEEG Dataset",
+  "sizes": [
+    "7.03 GB (783 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Derivative BIDS-iEEG conversion of intracortical spike-band power recordings from a BrainGate2 clinical trial participant (sub-T12) with four 64-channel Utah microelectrode arrays placed in speech motor areas 6v and 44. The dataset contains 391 BrainVision recordings (about 41 hours across 28 sessions) of 20 ms binned spike-band power from sentence, diagnostic, and tuning tasks. It supports research on speech decoding brain-computer interfaces and speech neuroprostheses.",
+  "methods_description": "Neural activity was recorded with four 64-channel Utah microelectrode arrays (256 channels) in area 6v and area 44. Upstream preprocessing applied 250 Hz high-pass filtering and extracted 20 ms binned spike-band power. The 256 spikePow channels were converted to BIDS-iEEG BrainVision format, and audio and threshold-crossing variables were omitted.",
+  "keywords": [
+    {
+      "term": "intracortical recording"
+    },
+    {
+      "term": "iEEG"
+    },
+    {
+      "term": "speech neuroprosthesis"
+    },
+    {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "spike-band power"
+    },
+    {
+      "term": "Utah array"
+    },
+    {
+      "term": "speech decoding"
+    }
+  ],
+  "source_hash": "90e87cab5265682080de7096a959cf8df44a950333a9ade2a4dcc9ad99780507"
+}
