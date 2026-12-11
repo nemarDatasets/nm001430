@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data for: A high-performance speech neuroprosthesis",
-  "description": "A derivative BIDS-iEEG conversion of intracortical spike-band power recordings from a BrainGate2 clinical trial participant (sub-T12) with four 64-channel Utah microelectrode arrays placed in speech-related cortical areas 6v and 44. The data are 20 ms binned spike-band power from 256 channels, covering sentence-reading, diagnostic, and tuning tasks across 28 sessions (391 recordings, about 41 hours). They support research on decoding attempted speech for a speech neuroprosthesis.",
-  "methods_description": "Neural activity was recorded with four 64-channel Utah microelectrode arrays (256 channels) in area 6v and area 44. The upstream Dryad release applied 250 Hz high-pass filtering and extracted 20 ms binned spike-band power. Only the spikePow channels were converted to BrainVision iEEG format. Audio, threshold crossings, and language models were omitted.",
+  "description": "A BIDS-iEEG derivative conversion of intracortical recordings from a BrainGate2 clinical trial participant (T12) with four 64-channel Utah microelectrode arrays placed in area 6v and area 44. It contains 20 ms binned spike-band power (50 Hz) from 256 channels, covering sentence, diagnostic, and tuning tasks. The data comprise 391 recordings (about 41 hours) across 28 sessions, converted from the Dryad release accompanying a speech neuroprosthesis study.",
+  "methods_description": "Intracortical spike-band power was recorded with four 64-channel Utah arrays (256 channels) in speech motor cortex (area 6v and area 44). Upstream preprocessing applied 250 Hz high-pass filtering and binned spike-band power at 20 ms. Only the neural spikePow channels were converted to BrainVision iEEG format; audio, threshold crossings, and ML models were omitted.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -49,7 +49,7 @@
   },
   "keywords": [
     {
-      "term": "intracortical recording"
+      "term": "intracortical electrophysiology"
     },
     {
       "term": "iEEG"
@@ -61,7 +61,7 @@
       "term": "brain-computer interface"
     },
     {
-      "term": "Utah array"
+      "term": "Utah microelectrode array"
     },
     {
       "term": "spike-band power"
@@ -114,5 +114,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "90e87cab5265682080de7096a959cf8df44a950333a9ade2a4dcc9ad99780507"
+  "source_hash": "6ea99e432ea5fdc99471433900d509c87d32771130529451740c24e633c8f26d"
 }
