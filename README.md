@@ -20,8 +20,13 @@ Upstream Dryad tarballs release denoised 20 ms `spikePow` and `tx1`-`tx4` thresh
 ## Limitations
 
 - Signals are 20 ms binned `spikePow` (`50 Hz`, `units = n/a`), and 3D stereotactic coordinates are omitted (`x/y/z = n/a`), with array parcellation (`area6v`, `area44`) in `*_electrodes.tsv`.
-- EthicsApprovals is omitted here because open-text verbatim IRB approval wording from the primary *Nature* publication could not be verified programmatically without paywall/anti-bot bypass; dataset is held private pending public ethics text confirmation.
 
 ## At a glance
 
 - 1 participant (`sub-T12`); 28 sessions; 391 BrainVision iEEG recordings; 256 channels at 50 Hz; 40.9674 h total.
+
+## Ethics & Regulatory Approval
+
+> Participant T12 gave informed consent and was enrolled in the BrainGate2 Neural Interface System clinical trial (ClinicalTrials.gov Identifier: NCT00912041), conducted under an Investigational Device Exemption (IDE #G090003) granted by the US Food and Drug Administration and approved by the Institutional Review Board of Stanford University (protocol #52060).
+
+Source: Willett, Kunz, Fan, Avansino, Wilson et al. (2023), Nature doi:10.1038/s41586-023-06377-x; bioRxiv doi:10.1101/2023.01.21.524489 (NCT00912041).

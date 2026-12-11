@@ -3,7 +3,7 @@
   "BIDSVersion": "1.9.0",
   "DatasetType": "derivative",
   "License": "CC0-1.0",
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "Authors": [
     "Francis Willett",
     "Erin Kunz",
@@ -40,5 +40,8 @@
     "https://doi.org/10.1038/s41586-023-06377-x",
     "https://doi.org/10.1101/2023.01.21.524489"
   ],
-  "HowToAcknowledge": "Please cite the original Dryad data release in SourceDatasets and the primary publication in ReferencesAndLinks."
+  "HowToAcknowledge": "Please cite the original Dryad data release in SourceDatasets and the primary publication in ReferencesAndLinks.",
+  "EthicsApprovals": [
+    "Participant T12 gave informed consent and was enrolled in the BrainGate2 Neural Interface System clinical trial (ClinicalTrials.gov Identifier: NCT00912041), conducted under an Investigational Device Exemption (IDE #G090003) granted by the US Food and Drug Administration and approved by the Institutional Review Board of Stanford University (protocol #52060)."
+  ]
 }

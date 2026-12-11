@@ -1,2 +1,5 @@
+1.0.1 2026-12-11
+  - Document FDA IDE #G090003 and Stanford University IRB approval in EthicsApprovals, README.md, and ReferencesAndLinks; bump Version to 1.0.1.
+
 1.0.0 2026-12-11
   - Initial private BIDS-iEEG derivative conversion of 391 spikePow recordings (40.9674 h) from Dryad doi:10.5061/dryad.x69p8czpq (v9), strictly excluding all microphone audio, MFCC features, Kaldi LMs, and TensorFlow artifacts.
