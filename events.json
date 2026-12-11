@@ -1,0 +1,20 @@
+{
+  "onset": {
+    "Description": "Trial onset relative to recording block start",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Trial duration from delay/go onset to go epoch end",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Experimental paradigm (`sentences`, `diagnostic`, `tuning`, or `sentences_holdout`)"
+  },
+  "go_cue_sec": {
+    "Description": "Go-cue onset relative to block recording start",
+    "Units": "s"
+  },
+  "cue_or_sentence": {
+    "Description": "Sentence prompt or word/movement/phoneme cue (`n/a` for held-out partition)"
+  }
+}

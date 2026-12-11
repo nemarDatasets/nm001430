@@ -1,0 +1,5 @@
+{
+  "iEEGCoordinateSystem": "Other",
+  "iEEGCoordinateUnits": "n/a",
+  "iEEGCoordinateSystemDescription": "3D electrode coordinates are not provided in the source release; cortical array labels are recorded in electrodes.tsv group."
+}

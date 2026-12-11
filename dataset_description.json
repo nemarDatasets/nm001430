@@ -1,0 +1,44 @@
+{
+  "Name": "Data for: A high-performance speech neuroprosthesis",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "derivative",
+  "License": "CC0-1.0",
+  "Version": "1.0.0",
+  "Authors": [
+    "Francis Willett",
+    "Erin Kunz",
+    "Chaofei Fan",
+    "Donald Avansino",
+    "Guy Wilson",
+    "Eun Young Choi",
+    "Foram Kamdar",
+    "Matthew Glasser",
+    "Leigh Hochberg",
+    "Shaul Druckmann",
+    "Krishna Shenoy",
+    "Jaimie Henderson"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "Upstream Dryad Preprocessing",
+      "Description": "250 Hz high-pass filtering and binned spike-band power / threshold-crossing extraction"
+    },
+    {
+      "Name": "nemar-digestion-framework",
+      "Description": "BIDS-iEEG BrainVision conversion and NeuralReport QC"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://datadryad.org/dataset/doi:10.5061/dryad.x69p8czpq",
+      "DOI": "10.5061/dryad.x69p8czpq",
+      "Version": "9"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://datadryad.org/dataset/doi:10.5061/dryad.x69p8czpq",
+    "https://doi.org/10.1038/s41586-023-06377-x",
+    "https://doi.org/10.1101/2023.01.21.524489"
+  ],
+  "HowToAcknowledge": "Please cite the original Dryad data release in SourceDatasets and the primary publication in ReferencesAndLinks."
+}
