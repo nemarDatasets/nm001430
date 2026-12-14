@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data for: A high-performance speech neuroprosthesis",
-  "description": "A BIDS-iEEG derivative conversion of intracortical recordings from a BrainGate2 clinical trial participant (T12) with four 64-channel Utah microelectrode arrays placed in area 6v and area 44. It contains 20 ms binned spike-band power (50 Hz) from 256 channels, covering sentence, diagnostic, and tuning tasks. The data comprise 391 recordings (about 41 hours) across 28 sessions, converted from the Dryad release accompanying a speech neuroprosthesis study.",
-  "methods_description": "Intracortical spike-band power was recorded with four 64-channel Utah arrays (256 channels) in speech motor cortex (area 6v and area 44). Upstream preprocessing applied 250 Hz high-pass filtering and binned spike-band power at 20 ms. Only the neural spikePow channels were converted to BrainVision iEEG format; audio, threshold crossings, and ML models were omitted.",
+  "description": "A BIDS-iEEG derivative conversion of intracortical recordings from a BrainGate2 clinical trial participant (T12) with four 64-channel Utah microelectrode arrays in speech motor areas 6v and 44. It contains 20 ms binned spike-band power for 256 channels across sentence, diagnostic, and tuning tasks. In total it holds 391 recordings across 28 sessions, about 41 hours. The data support the development of a high-performance speech neuroprosthesis.",
+  "methods_description": "Spike-band power was extracted at 20 ms bins (50 Hz) from 256 channels of Utah arrays in area 6v and area 44. The upstream Dryad data were high-pass filtered at 250 Hz. They were converted to BrainVision iEEG format with BIDS. Audio, threshold crossings, and language model files were omitted.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -49,16 +49,16 @@
   },
   "keywords": [
     {
-      "term": "intracortical electrophysiology"
-    },
-    {
-      "term": "iEEG"
+      "term": "intracortical recording"
     },
     {
       "term": "speech neuroprosthesis"
     },
     {
-      "term": "brain-computer interface"
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     },
     {
       "term": "Utah microelectrode array"
@@ -68,6 +68,9 @@
     },
     {
       "term": "speech decoding"
+    },
+    {
+      "term": "iEEG"
     }
   ],
   "related_identifiers": [
@@ -112,7 +115,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "6ea99e432ea5fdc99471433900d509c87d32771130529451740c24e633c8f26d"
+  "source_hash": "0d7ae8eac9dfb765b39ea3919d3e8dfcba1dbc0e467a0b06fbb95c529a61624b"
 }
