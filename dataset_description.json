@@ -43,5 +43,6 @@
   "HowToAcknowledge": "Please cite the original Dryad data release in SourceDatasets and the primary publication in ReferencesAndLinks.",
   "EthicsApprovals": [
     "Participant T12 gave informed consent and was enrolled in the BrainGate2 Neural Interface System clinical trial (ClinicalTrials.gov Identifier: NCT00912041), conducted under an Investigational Device Exemption (IDE #G090003) granted by the US Food and Drug Administration and approved by the Institutional Review Board of Stanford University (protocol #52060)."
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001430"
 }
